@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Produtos</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Gestão de Produtos</h1>
+
+    <form id="form">
+        <input type="hidden" id="id">
+
+        <label>Nome</label>
+        <input type="text" id="nome" required>
+
+       <br> <label>Descrição</label></br>
+        <input type="text" id="descricao" required>
+
+       <br> <label>Preço</label></br>
+        <input type="number" id="preco" step="0.01" required>
+
+        <button type="submit">Salvar</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Descrição</th>
+                <th>Preço</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="lista"></tbody>
+    </table>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
