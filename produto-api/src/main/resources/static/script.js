@@ -29,12 +29,12 @@ function salvarProduto(event) {
         },
         body: JSON.stringify(produto)
     })
-    .then(() => {
-        form.reset();
-        idInput.value = '';
-        carregarProdutos();
-    })
-    .catch(err => alert('Erro ao salvar produto'));
+        .then(() => {
+            form.reset();
+            idInput.value = '';
+            carregarProdutos();
+        })
+        .catch(err => alert('Erro ao salvar produto'));
 }
 
 function carregarProdutos() {
